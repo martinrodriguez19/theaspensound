@@ -1,11 +1,9 @@
 /* eslint-disable react/no-unescaped-entities */
 import Image from "next/image";
 import Link from "next/link";
-import { Music, Mic2, Guitar, Radio } from "lucide-react";
 import Navbar from "../../components/Navbar";
 import HeroSection from "../../components/HeroSection";
 import AnimatedBanner from "../../components/AnimatedBanner";
-import ServiceCard from "../../components/ServiceCard";
 import LogosCarousel from "../../components/LogosCarrusel";
 import FinalCTA from "../../components/FinalCTA";
 import Footer from "../../components/Footer";
