@@ -9,13 +9,11 @@ export default function HeroSection() {
         {/* Left: Text Content */}
         <div className="space-y-6 animate-fade-in">
           <h1 className="headline-text">
-            THE ASPEN SOUND -
-            <br />
-            Banda en vivo.
+               La MEJOR Banda Retro para Eventos en Buenos Aires
+
           </h1>
           <p className="text-xl md:text-2xl font-light leading-relaxed max-w-xl">
-            Reviviendo los clásicos que marcaron generaciones. 
-            Repertorios de los 70s, 80s y 90s. <br/> Fundada en Pilar, Buenos Aires Argentina.
+           Shows en vivo con clásicos de los 70s, 80s y 90s para casamientos, corporativos y fiestas.
           </p>
           <div className="pt-4">
             <Link href="/contacto" className="btn-primary">

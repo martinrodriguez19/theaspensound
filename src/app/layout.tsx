@@ -13,8 +13,11 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "The Aspen Sound | Banda Retro En Vivo en Buenos Aires",
+  title: "MEJOR Banda Retro para Eventos en Buenos Aires | The Aspen Sound - Contrataciones",
   description: "Banda tributo especializada en clásicos del rock de los 70s, 80s y 90s. Aspen, The Beatles y más. Contrataciones para eventos en Buenos Aires y Argentina.",
+  icons: {
+    icon: "/favicon.ico",
+  },
   keywords: "banda covers buenos aires, banda tributo argentina, música 80s 90s, the beatles tributo, aspen covers, banda para eventos buenos aires, música retro argentina",
   authors: [{ name: "The Aspen Sound" }],
   creator: "The Aspen Sound",

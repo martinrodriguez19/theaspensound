@@ -58,8 +58,8 @@ export default function HomePage() {
         {/* Services/Repertoire */}
         <section className="py-20" style={{ backgroundColor: '#191919' }}>
           <div className="container-custom">
-            <h2 className="headline-text text-center mb-4">REPERTORIOS</h2>
-            <p className="text-center text-xl mb-12 text-gray-400">
+            <h2 className="headline-text text-center mb-4">REPERTORIOS | Música 80s 90s y Tributo Beatles</h2>
+            <p className="text-center text-xl mb-12 text-gray-200">
               Tres décadas de rock en un show
             </p>
             
@@ -107,8 +107,8 @@ export default function HomePage() {
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               {/* Left: About Text */}
               <div className="space-y-6">
-                <h2 className="headline-text">SOBRE NOSOTROS</h2>
-                <div className="newspaper-column text-gray-300">
+                <h2 className="headline-text">Eventos Sociales, Casamientos y Corporativos</h2>
+                <div className="newspaper-column text-gray-200">
                   <p className="mb-4">
                     The Aspen Sound es una banda argentina dedicada a interpretar los grandes clásicos internacionales de las décadas de los 70, 80 y 90. Con una formación de músicos talentosos y un enfoque apasionado por revivir la magia de esta era dorada de la música, la banda ha logrado capturar la esencia de artistas icónicos como Bryan Adams, The Beatles, Queen, Rod Stewart, David Bowie, Toto,  Eric Clapton, Sting,  entre muchos otros.
 
@@ -143,7 +143,7 @@ export default function HomePage() {
       {/* Testimonials - Convertido en carrusel de capturas de pantalla */}
        <section className="py-20" style={{ backgroundColor: '#191919' }}>
           <div className="container-custom">
-            <h2 className="headline-text text-center mb-12">TESTIMONIOS</h2>
+            <h2 className="headline-text text-center mb-12">Opiniones de Clientes | Banda Retro para Eventos</h2>
              <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
               {testimoniales.map((testimoniales) => (
                 <div
