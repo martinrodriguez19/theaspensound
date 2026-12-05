@@ -12,6 +12,12 @@ import Acustico from "../../public/images/acustico.gif"
 import Aspen from "../../public/images/aspen.gif"
 import Bsas from "../../public/images/bsasvip.png"
 import AudioPlayer from "../../components/AudioPlayer";
+import ProximosEventos from "../../components/ProximosEventos";
+
+// Regenera cada hora para que las fechas pasadas se oculten solas
+export const revalidate = 3600;
+
+export const metadata = { alternates: { canonical: "/" } };
 
 
 export default function HomePage() {
@@ -52,6 +58,8 @@ export default function HomePage() {
         <HeroSection />
         
         <AnimatedBanner />
+
+        <ProximosEventos limite={3} verTodas />
 
         {/* Services/Repertoire */}
         <section className="py-20" style={{ backgroundColor: '#191919' }}>
@@ -105,14 +113,14 @@ export default function HomePage() {
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               {/* Left: About Text */}
               <div className="space-y-6">
-                <h2 className="headline-text">Eventos Sociales, Casamientos y Corporativos</h2>
+                <h2 className="headline-text">Casamientos, Cumpleaños y Eventos Corporativos</h2>
                 <div className="newspaper-column text-gray-200">
                   <p className="mb-4">
                     The Aspen Sound es una banda argentina dedicada a interpretar los grandes clásicos internacionales de las décadas de los 70, 80 y 90. Con una formación de músicos talentosos y un enfoque apasionado por revivir la magia de esta era dorada de la música, la banda ha logrado capturar la esencia de artistas icónicos como Bryan Adams, The Beatles, Queen, Rod Stewart, David Bowie, Toto,  Eric Clapton, Sting,  entre muchos otros.
 
                   </p>
                   <p className="mb-4">
-                    Beto Rodríguez, como fundador y guitarrista rítmico, lidera el grupo con su visión artística; Alan Leal Dasso, en el bajo, y voz principal a Sebastián Larroca, como guitarrista líder, recrea los solos y riffs emblemáticos con maestría; Gabriel Whright, en los teclados, reproduce las atmósferas distintivas de los 80; y Nano Durand, en la batería, imprime la fuerza y precisión necesarias para cada tema. Como vocalista invitado, Nico Furman se suma al grupo, aportando su voz rasposa y poderosa, ideal para los clásicos de la época.
+                    Beto Rodríguez, como fundador y guitarrista rítmico, lidera el grupo con su visión artística; Alan Leal Dasso, en bajo y voz principal; Sebastián Larroca, como guitarrista líder, recrea los solos y riffs emblemáticos con maestría; Gabriel Whright, en los teclados, reproduce las atmósferas distintivas de los 80; y Nano Durand, en la batería, imprime la fuerza y precisión necesarias para cada tema.
 
                   </p>
            

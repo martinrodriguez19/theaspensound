@@ -5,6 +5,7 @@ import Navbar from '../../../components/Navbar';
 import Footer from '../../../components/Footer';
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/contacto" },
   title: 'Contacto - The Aspen Sound',
   description: 'Contacta con la banda para contrataciones y consultas.',
 };
