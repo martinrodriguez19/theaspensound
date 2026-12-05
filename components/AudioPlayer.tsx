@@ -26,13 +26,6 @@ export default function AudioPlayer() {
       duration: "3:45"
     },
     {
-      id: 2,
-      title: "Heaven",
-      artist: "The Aspen Sound ft. Nico Furman (Cover)",
-      audioUrl: "/audio/heaven.mp3",
-      duration: "4:12"
-    },
-    {
       id: 3,
       title: "Lets Dance",
       artist: "The Aspen Sound (Cover)",

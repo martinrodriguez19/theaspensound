@@ -13,6 +13,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.theaspensound.com"),
   title: "MEJOR Banda Retro para Eventos en Buenos Aires | The Aspen Sound - Contrataciones",
   description: "Banda tributo especializada en clásicos del rock de los 70s, 80s y 90s. Aspen, The Beatles y más. Contrataciones para eventos en Buenos Aires y Argentina.",
   icons: {
@@ -30,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "The Aspen Sound | Banda Retro En Vivo",
     description: "Revive los clásicos del rock con The Aspen Sound. Banda profesional para eventos en Buenos Aires.",
-    url: "https://theaspensound.com.ar",
+    url: "https://www.theaspensound.com",
     siteName: "The Aspen Sound",
     locale: "es_AR",
     type: "website",
@@ -73,7 +74,6 @@ export default function RootLayout({
   return (
     <html lang="es-AR" className={`${inter.variable} ${playfair.variable}`}>
       <head>
-        <link rel="canonical" href="https://theaspensound.com.ar" />
         <meta name="geo.region" content="AR-C" />
         <meta name="geo.placename" content="Buenos Aires" />
         <meta name="geo.position" content="-34.603722;-58.381592" />
