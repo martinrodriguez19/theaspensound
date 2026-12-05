@@ -10,8 +10,6 @@
   },
   "dependencies": {
     "lucide-react": "^0.553.0",
-    "mongodb": "^7.0.0",
-    "mongoose": "^8.19.3",
     "next": "^16.5.0",
     "react": "^19.2.9",
     "react-dom": "^19.2.9",
